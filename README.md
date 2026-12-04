@@ -38,7 +38,7 @@ My professional and research interests focus on applying computational, statisti
 
 ---
 
-## 🎯 Research & Professional Interests
+##  Research & Professional Interests
 
 - **Data Analytics:** Data cleaning, exploratory data analysis, statistical inference, and data visualization.
 - **Econometrics:** Panel data econometrics, regression analysis, fixed effects, and causal inference methods.
@@ -49,7 +49,7 @@ My professional and research interests focus on applying computational, statisti
 
 ---
 
-## 🛠️ Technical Skills
+##  Technical Skills
 
 | Category | Tools, Technologies & Methods |
 |---|---|
@@ -65,7 +65,7 @@ My professional and research interests focus on applying computational, statisti
 
 ---
 
-## 📊 Featured Research & Portfolio Projects
+##  Featured Research & Portfolio Projects
 
 ### 1. Quantitative Finance Portfolio
 
@@ -133,7 +133,7 @@ Practical analytical and programming projects demonstrating computational proble
 
 ---
 
-## 🎓 Education & Professional Credentials
+##  Education & Professional Credentials
 
 - **Master of Science in Financial Engineering (MScFE)** — WorldQuant University (Candidate).
 - **Foundation of Financial Engineering (FFE)** — WorldQuant University (Certified).
@@ -145,7 +145,7 @@ Practical analytical and programming projects demonstrating computational proble
 
 ---
 
-## 👨‍🏫 Professional Experience
+##  Professional Experience
 
 ### Computer Science & Data Instructor
 **Kombolcha Polytechnic College, Ethiopia**
@@ -162,7 +162,7 @@ Over 8 years of experience in computer science education, programming instructio
 
 ---
 
-## 🔬 Current Learning & Research Focus
+##  Current Learning & Research Focus
 
 My current academic and professional development focuses on:
 
@@ -175,7 +175,7 @@ My current academic and professional development focuses on:
 
 ---
 
-## 🤝 Collaboration & Career Opportunities
+##  Collaboration & Career Opportunities
 
 I welcome opportunities to collaborate with:
 
@@ -196,7 +196,7 @@ I welcome opportunities to collaborate with:
 
 ---
 
-## 📬 Connect With Me
+##  Connect With Me
 
 | Platform | Profile |
 |---|---|
@@ -207,7 +207,7 @@ I welcome opportunities to collaborate with:
 
 ---
 
-## 💡 Professional Philosophy
+##  Professional Philosophy
 
 > Data becomes valuable when rigorous analysis transforms it into meaningful evidence, actionable insights, and better decisions.
 
