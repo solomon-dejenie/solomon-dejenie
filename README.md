@@ -115,7 +115,7 @@ Applied financial econometric modeling using financial market data and statistic
 - Financial forecasting and model diagnostics.
 - Financial data visualization.
 
-  **Repository:** [Quantitative Finance Portfolio](https://github.com/solomon-dejenie/quantitative-finance-portfolio) 
+  **Repository:** [Financial Econometrics & Time Series Analysis Portfolio]([(https://github.com/solomon-dejenie/quantitative-finance-portfolio/tree/main/03_financial_econometrics)]) 
 
 ### 4. Python & Data Analytics Projects
 
