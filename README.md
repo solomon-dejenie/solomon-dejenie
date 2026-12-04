@@ -84,7 +84,8 @@ A collection of applied quantitative finance and financial data science projects
 - Financial Asset Return and Risk Analysis
 - Financial Econometrics and Time Series Modeling
 
-**Repository:** [Quantitative Finance Portfolio](https://github.com/solomon-dejenie/quantitative-finance-portfolio)
+**Repository:** [Quantitative Finance Portfolio](https://github.com/solomon-dejenie/quantitative-finance-portfolio) </br>
+
 **Repository:** <a href="https://github.com/solomon-dejenie/quantitative-finance-portfolio" target="_blank" rel="noopener noreferrer">Quantitative Finance Portfolio</a>
 
 ### 2. Yale Pre-Doctoral Fellowship Research — Public Debt and Private-Sector Credit in Sub-Saharan Africa
