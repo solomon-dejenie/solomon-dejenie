@@ -106,7 +106,7 @@ An empirical research project examining the relationship between public debt, go
 
 **Primary research interest:** Public Finance and Financial Regulation.
 
-**Repository:** [Yale Pre-Doctoral Fellowship Research Portfolio](https://github.com/solomon-dejenie/quantitative-finance-portfolio)
+**Repository:** [Yale Pre-Doctoral Fellowship Research Portfolio](https://github.com/solomon-dejenie/Yale_Public_Finance_Research)
 
 
 ### 3. Financial Econometrics & Time Series Analysis
