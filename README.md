@@ -30,12 +30,6 @@
 
 ---
 
-# Solomon Dejenie
-
-### Data Analyst | Econometrics & Time Series Analyst | Financial Engineering | Quantitative Research
-
-**Turning data into evidence, insights, and informed decisions through Python, econometrics, statistical analysis, and financial modeling.**
-
 I am a Computer Science and Data Analytics professional with over **8 years of experience in teaching, programming, applied statistics, and technical mentoring**. My academic background combines Computer Science, Financial Engineering, and quantitative research.
 
 I hold a **Foundation of Financial Engineering (FFE) certification from WorldQuant University (WQU)** and am currently pursuing the **Master of Science in Financial Engineering (MScFE)** at WQU.
