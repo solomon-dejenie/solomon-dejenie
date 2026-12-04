@@ -7,12 +7,11 @@
 
 <!-- GitHub Profile README — Repo: solomon-dejenie/solomon-dejenie -->
 
-<h1 align="center"> Hi, I'm Solomon Dejenie</h1>
+# Solomon Dejenie
 
-<p align="center">
-  <strong>Data Analyst · Econometrics & Time Series Specialist · Financial Engineering Certified</strong><br/>
-  <em>8+ Years CS Instructor · Python · SQL · Statistics · Open to Remote Opportunities</em>
-</p>
+### Data Analyst | Econometrics & Time Series Analyst | Financial Engineering | Quantitative Research
+
+**Turning data into evidence, insights, and informed decisions through Python, econometrics, statistical analysis, and financial modeling.**
 
 <p align="center">
   <a href="https://www.linkedin.com/in/solomon-dejenie">
@@ -31,97 +30,190 @@
 
 ---
 
-##  About Me
+# Solomon Dejenie
 
-I build **data-driven solutions** at the intersection of economics, statistics, and finance. With **8+ years** as a Computer Science Instructor and hands-on project experience in portfolio optimization, asset return analysis, and time series forecasting — I bring both rigorous analytical thinking and clear communication to every problem.
+### Data Analyst | Econometrics & Time Series Analyst | Financial Engineering | Quantitative Research
 
-I am actively seeking my **first remote/online opportunity** in data analysis, quantitative research, or financial analytics. If you need someone who can turn raw economic data into clear, actionable insights — let's connect.
+**Turning data into evidence, insights, and informed decisions through Python, econometrics, statistical analysis, and financial modeling.**
 
----
+I am a Computer Science and Data Analytics professional with over **8 years of experience in teaching, programming, applied statistics, and technical mentoring**. My academic background combines Computer Science, Financial Engineering, and quantitative research.
 
-##  Featured Projects
+I hold a **Foundation of Financial Engineering (FFE) certification from WorldQuant University (WQU)** and am currently pursuing the **Master of Science in Financial Engineering (MScFE)** at WQU.
 
-###  [Efficient Frontier & Portfolio Optimization](https://github.com/solomon-dejenie/quantitative-finance-portfolio/tree/main/01_efficient_frontier)
-
-Constructs the efficient frontier for multi-asset portfolios using Modern Portfolio Theory (MPT). Identifies the optimal risk-return tradeoff, calculates Sharpe ratios, and visualizes the capital market line — enabling data-driven investment decisions.
-
-```
-Tools: Python · NumPy · SciPy · Matplotlib · MPT
-```
+My professional and research interests focus on applying computational, statistical, and econometric methods to real-world financial, economic, and public policy challenges.
 
 ---
 
-###  [Financial Asset Return Analysis](https://github.com/solomon-dejenie/quantitative-finance-portfolio/tree/main/02_asset_return_analysis)
+## 🎯 Research & Professional Interests
 
-Analyzes historical return distributions across financial assets — computing volatility, skewness, kurtosis, and correlation matrices. Includes statistical tests for normality and risk-adjusted performance metrics.
-
-```
-Tools: Python · Pandas · Statsmodels · Seaborn · Statistics
-```
-
----
-
-###  [Financial Econometrics: Time Series Analysis & Regression](https://github.com/solomon-dejenie/quantitative-finance-portfolio/tree/main/03_financial_econometrics)
-
-Applies ARIMA, GARCH, and VAR models for economic forecasting. Covers cointegration testing, stationarity (ADF/KPSS), and OLS regression diagnostics — from academic foundations to real financial data.
-
-```
-Tools: Python · ARIMA · GARCH · VAR · OLS · Statsmodels
-```
+- **Data Analytics:** Data cleaning, exploratory data analysis, statistical inference, and data visualization.
+- **Econometrics:** Panel data econometrics, regression analysis, fixed effects, and causal inference methods.
+- **Time Series Analysis:** Financial time series, forecasting, VECM, ECM, and econometric modeling.
+- **Financial Engineering:** Portfolio optimization, asset return analysis, risk modeling, and quantitative finance.
+- **Public Finance & Financial Regulation:** Public debt, financial development, fiscal policy, and private-sector credit.
+- **Machine Learning:** Predictive modeling, statistical learning, and data-driven decision-making.
 
 ---
 
-##  Skills & Tools
+## 🛠️ Technical Skills
 
-```
-Languages     │ Python · SQL
-Statistics    │ Econometrics · Hypothesis Testing · Probability · Regression
-Forecasting   │ ARIMA · GARCH · VAR · Time Series Analysis
-Finance       │ Financial Modeling · Portfolio Optimization · Risk Analysis
-Libraries     │ Pandas · NumPy · Scikit-learn · Statsmodels · Matplotlib · Seaborn
-Education     │ CS Instruction (8+ yrs) · Curriculum Design · Technical Mentorship
-```
-
----
-
-##  GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=solomon-dejenie&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="180" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=solomon-dejeniee&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" height="180" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=solomon-dejenie&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak" />
-</p>
-
----
-
-##  Let's Work Together
-
-I am open to **freelance, contract, and full-time remote roles** in:
-
--  Data Analysis & Business Intelligence
--  Quantitative / Financial Analytics
--  Econometrics & Statistical Modeling
--  Data Science Instruction or Curriculum Consulting
-
-**Reach me at:**
-
-| Channel | Details |
+| Category | Tools, Technologies & Methods |
 |---|---|
-|  Email | [soldm7@yahoo.com](mailto:soldm7@yahoo.com) |
-|  LinkedIn | [linkedin.com/in/solomon-dejenie](https://www.linkedin.com/in/solomon-quant/) |
-|  GitHub | [github.com/solomon-dejenie](https://github.com/solomon-dejenie) |
+| Programming | Python, SQL |
+| Data Analysis | Pandas, NumPy, SciPy |
+| Statistical Computing | Statsmodels, Statistical Inference, Regression |
+| Econometrics | Panel Data, TWFE, Fixed Effects, VECM, ECM |
+| Time Series | Forecasting, Financial Time Series, Model Diagnostics |
+| Machine Learning | Scikit-learn, Predictive Modeling |
+| Financial Engineering | Portfolio Optimization, Risk Analysis, Financial Modeling |
+| Visualization | Matplotlib, Seaborn, Power BI |
+| Development | Jupyter Notebook, JupyterLab, Git, GitHub |
 
 ---
 
-> *"In God we trust; all others must bring data."* — W. Edwards Deming
+## 📊 Featured Research & Portfolio Projects
 
-**Fun fact:** I fell in love with econometrics because it proves that even human behavior follows patterns — if you look at the right data. 
+### 1. Quantitative Finance Portfolio
+
+A collection of applied quantitative finance and financial data science projects demonstrating portfolio construction, asset return analysis, risk measurement, and computational financial modeling.
+
+**Key components:**
+- Modern Portfolio Theory
+- Efficient Frontier Analysis
+- Portfolio Optimization and Asset Allocation
+- Financial Asset Return and Risk Analysis
+- Financial Econometrics and Time Series Modeling
+
+**Repository:** [Quantitative Finance Portfolio](https://github.com/solomon-dejenie/quantitative-finance-portfolio)
+
+### 2. Yale Pre-Doctoral Fellowship Research — Public Debt and Private-Sector Credit in Sub-Saharan Africa
+
+An empirical research project examining the relationship between public debt, government interest-payment burdens, and private-sector credit in Sub-Saharan African economies.
+
+**Research methodology and analytical components:**
+- World Bank economic and financial indicators.
+- Country-year panel data construction.
+- Data coverage and missingness diagnostics.
+- Two-Way Fixed Effects (TWFE) estimation.
+- Country-clustered standard errors.
+- Country and year fixed effects.
+- Robustness and alternative model specifications.
+- Independent coefficient verification using NumPy linear algebra.
+- Reproducible Python research workflows.
+- Automated tables, figures, and research documentation.
+
+**Research period:** 2000–2023.
+
+**Primary research interest:** Public Finance and Financial Regulation.
+
+**Repository:** [Yale Pre-Doctoral Fellowship Research Portfolio](https://github.com/solomon-dejenie/quantitative-finance-portfolio)
+
+
+### 3. Financial Econometrics & Time Series Analysis
+
+Applied financial econometric modeling using financial market data and statistical techniques.
+
+**Key components:**
+- Vector Error Correction Models (VECM).
+- Error Correction Models (ECM).
+- Markov Switching Models.
+- Rolling parameter stability analysis.
+- Financial forecasting and model diagnostics.
+- Financial data visualization.
+
+### 4. Python & Data Analytics Projects
+
+Practical analytical and programming projects demonstrating computational problem-solving and data-driven research.
+
+**Key components:**
+- Data acquisition and preprocessing.
+- Exploratory Data Analysis.
+- Statistical analysis and hypothesis testing.
+- Predictive analytics.
+- Data visualization.
+- Reproducible analytical notebooks.
+
+**Explore more:** [GitHub Repositories](https://github.com/solomon-dejenie?tab=repositories)
 
 ---
 
-<p align="center">
-  <em>Open to collaboration, freelance projects, and remote full-time opportunities worldwide.</em>
-</p>
+## 🎓 Education & Professional Credentials
+
+- **Master of Science in Financial Engineering (MScFE)** — WorldQuant University (Candidate).
+- **Foundation of Financial Engineering (FFE)** — WorldQuant University (Certified).
+- **Diploma of Computer Science** — RMIT University.
+- **Bachelor of Science in Computer Science** — Addis Ababa University.
+- **Oracle 10g SQL Expert Training** — Oracle University.
+
+**Professional Credential:** [Verify WQU Financial Engineering Certification on Credly](https://www.credly.com/badges/0255460d-39cd-4577-9716-aaca8fd392f2/public_url)
+
+---
+
+## 👨‍🏫 Professional Experience
+
+### Computer Science & Data Instructor
+**Kombolcha Polytechnic College, Ethiopia**
+
+Over 8 years of experience in computer science education, programming instruction, applied statistics, and technical mentoring.
+
+**Core responsibilities and competencies:**
+- Teaching programming and computational problem-solving.
+- Computer science fundamentals, data structures, and algorithms.
+- Applied statistics and statistical computing.
+- Curriculum development and instructional planning.
+- Student mentoring and practical project supervision.
+- Supporting technology-oriented learning and analytical problem-solving.
+
+---
+
+## 🔬 Current Learning & Research Focus
+
+My current academic and professional development focuses on:
+
+1. Advanced Econometrics and Empirical Research.
+2. Public Finance and Financial Regulation.
+3. Financial Time Series Analysis and Forecasting.
+4. Quantitative Portfolio Management.
+5. Machine Learning Applications in Finance and Economics.
+6. Reproducible Research and Statistical Computing with Python.
+
+---
+
+## 🤝 Collaboration & Career Opportunities
+
+I welcome opportunities to collaborate with:
+
+- Economists and quantitative researchers.
+- Data Analytics and Financial Analytics teams.
+- Academic research institutions.
+- Financial technology and quantitative finance professionals.
+- Public policy and economic research organizations.
+- Organizations working with financial, economic, and public-sector data.
+
+**Open to:**
+- International remote opportunities.
+- Data Analyst and Financial Analyst positions.
+- Research internships and pre-doctoral fellowships.
+- Academic and professional research collaborations.
+- Freelance analytical and financial modeling projects.
+- International relocation opportunities.
+
+---
+
+## 📬 Connect With Me
+
+| Platform | Profile |
+|---|---|
+| GitHub | [solomon-dejenie](https://github.com/solomon-dejenie) |
+| LinkedIn | [Solomon Dejenie](https://www.linkedin.com/in/solomon-dejenie/) |
+| Credly | [Financial Engineering Credential](https://www.credly.com/badges/0255460d-39cd-4577-9716-aaca8fd392f2/public_url) |
+| Email | [soldm7@yahoo.com](mailto:soldm7@yahoo.com) |
+
+---
+
+## 💡 Professional Philosophy
+
+> Data becomes valuable when rigorous analysis transforms it into meaningful evidence, actionable insights, and better decisions.
+
+**Thank you for visiting my GitHub profile!**
+
